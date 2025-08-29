@@ -1,0 +1,11 @@
+C:\Users\Student\source\repos\Trafic Light Project\bin\Debug\Trafic Light Project.exe.config
+C:\Users\Student\source\repos\Trafic Light Project\bin\Debug\Trafic Light Project.exe
+C:\Users\Student\source\repos\Trafic Light Project\bin\Debug\Trafic Light Project.pdb
+C:\Users\Student\source\repos\Trafic Light Project\obj\Debug\Trafic Light Project.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\Trafic Light Project\obj\Debug\Trafic_Light_Project.ctrlTraficLight.resources
+C:\Users\Student\source\repos\Trafic Light Project\obj\Debug\Trafic_Light_Project.Properties.Resources.resources
+C:\Users\Student\source\repos\Trafic Light Project\obj\Debug\Trafic Light Project.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\Trafic Light Project\obj\Debug\Trafic Light Project.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Trafic Light Project\obj\Debug\Trafic Light Project.exe
+C:\Users\Student\source\repos\Trafic Light Project\obj\Debug\Trafic Light Project.pdb
+C:\Users\Student\source\repos\Trafic Light Project\obj\Debug\Trafic_Light_Project.Form1.resources
